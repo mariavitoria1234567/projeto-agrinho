@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Agro Moderno</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">AgroGame</div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+            </ul>
+            <div class="menu-toggle">&#9776;</div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Bem-vindo ao Jogo Agro Moderno</h1>
+        <p>Teste seus conhecimentos sobre agricultura sustentável e tecnologia no campo!</p>
+        <a href="#quiz" class="btn">Começar Quiz</a>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="quiz-section">
+        <h2>Quiz Agro Moderno</h2>
+        <div id="quiz-container">
+            <div id="question-container">
+                <p id="question"></p>
+            </div>
+            <div id="answer-buttons" class="btn-grid"></div>
+            <button id="next-btn" class="btn next-btn">Próxima</button>
+        </div>
+        <div id="result-container" class="hide">
+            <h3>Resultado: <span id="score"></span>/<span id="total"></span></h3>
+            <button id="restart-btn" class="btn">Recomeçar Quiz</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <h2>Sobre o Jogo</h2>
+        <p>Este quiz é educativo e interativo, mostrando como a tecnologia moderna transforma o agro e ajuda a produzir de forma sustentável.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 AgroGame - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
