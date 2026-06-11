@@ -3,55 +3,143 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quiz Agro Moderno</title>
+    <title>AgroFuturo | Sustentabilidade Inteligente</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Header -->
-    <header>
-        <nav class="navbar">
-            <div class="logo">AgroGame</div>
-            <ul class="nav-links">
-                <li><a href="#home">Início</a></li>
-                <li><a href="#quiz">Quiz</a></li>
-                <li><a href="#sobre">Sobre</a></li>
-            </ul>
-            <div class="menu-toggle">&#9776;</div>
-        </nav>
+
+    <header class="header">
+        <div class="container header-wrapper">
+            <a href="#" class="logo">Agro<span>Futuro</span></a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio" class="nav-link active">Início</a>
+                <a href="#pilares" class="nav-link">Pilares</a>
+                <a href="#simulador" class="nav-link">Simulador</a>
+                <a href="#contato" class="nav-link">Contato</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
     </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <h1>Bem-vindo ao Jogo Agro Moderno</h1>
-        <p>Teste seus conhecimentos sobre agricultura sustentável e tecnologia no campo!</p>
-        <a href="#quiz" class="btn">Começar Quiz</a>
-    </section>
-
-    <!-- Quiz Section -->
-    <section id="quiz" class="quiz-section">
-        <h2>Quiz Agro Moderno</h2>
-        <div id="quiz-container">
-            <div id="question-container">
-                <p id="question"></p>
+    <section id="inicio" class="hero-section">
+        <div class="container hero-wrapper">
+            <div class="hero-content">
+                <h1 class="hero-title">O Futuro da Agricultura é <span class="text-gradient">Sustentável</span></h1>
+                <p class="hero-description">
+                    Unimos tecnologia de ponta, automação e inteligência artificial para criar fazendas verticais urbanas que alimentam o amanhã economizando 95% mais água.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#simulador" class="btn btn-primary">Testar Simulador</a>
+                    <a href="#pilares" class="btn btn-secondary">Saber Mais</a>
+                </div>
             </div>
-            <div id="answer-buttons" class="btn-grid"></div>
-            <button id="next-btn" class="btn next-btn">Próxima</button>
-        </div>
-        <div id="result-container" class="hide">
-            <h3>Resultado: <span id="score"></span>/<span id="total"></span></h3>
-            <button id="restart-btn" class="btn">Recomeçar Quiz</button>
+            <div class="hero-image-container">
+                <div class="hero-blob"></div>
+                <i class="fa-solid fa-seedling hero-icon animate-float"></i>
+            </div>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="sobre" class="about">
-        <h2>Sobre o Jogo</h2>
-        <p>Este quiz é educativo e interativo, mostrando como a tecnologia moderna transforma o agro e ajuda a produzir de forma sustentável.</p>
+    <section id="pilares" class="section pilares-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nossos Pilares Tecnológicos</h2>
+                <p>Como transformamos a produção de alimentos nas grandes cidades.</p>
+            </div>
+
+            <div class="grid-cards">
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-droplet"></i></div>
+                    <h3>Hidroponia Vertical</h3>
+                    <p>Cultivo em camadas verticais utilizando soluções de nutrientes na água, reduzindo drasticamente o uso de solo e espaço.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-robot"></i></div>
+                    <h3>Automação com IA</h3>
+                    <p>Sensores monitoram temperatura, umidade e luz em tempo real, ajustando o ambiente para o crescimento perfeito.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-solar-panel"></i></div>
+                    <h3>Energia 100% Limpa</h3>
+                    <p>Toda a estrutura é alimentada por painéis solares e sistemas de biomassa, gerando pegada de carbono zero.</p>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 AgroGame - Todos os direitos reservados</p>
+    <section id="simulador" class="section simulador-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Simulador de Impacto Ecológico</h2>
+                <p>Veja quanta água e CO₂ você economizaria produzindo com a nossa tecnologia.</p>
+            </div>
+
+            <div class="simulador-wrapper">
+                <div class="simulador-controls">
+                    <label for="inputQuilos">Quantidade de alimento a produzir (em Kg):</label>
+                    <input type="number" id="inputQuilos" value="100" min="1" max="10000">
+                    <button id="btnCalcular" class="btn btn-primary">Calcular Impacto</button>
+                </div>
+
+                <div class="simulador-results">
+                    <div class="result-box">
+                        <i class="fa-solid fa-faucet-drip"></i>
+                        <div>
+                            <h4>Água Economizada</h4>
+                            <p id="resultadoAgua"><strong>0</strong> Litros</p>
+                        </div>
+                    </div>
+                    <div class="result-box">
+                        <i class="fa-solid fa-cloud-arrow-down"></i>
+                        <div>
+                            <h4>CO₂ Evitado</h4>
+                            <p id="resultadoCarbono"><strong>0</strong> Kg</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section contato-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Construa o Amanhã Conosco</h2>
+                <p>Entre em contato para parcerias, visitas técnicas ou projetos educacionais.</p>
+            </div>
+
+            <form id="formContato" class="form-contato">
+                <div class="form-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" required placeholder="Digite seu nome">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" required placeholder="seuemail@provedor.com">
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" rows="5" required placeholder="Como podemos ajudar?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-wrapper">
+            <p>&copy; 2026 AgroFuturo. Desenvolvido para um Amanhã Sustentável.</p>
+            <div class="footer-socials">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
     </footer>
 
     <script src="script.js"></script>
